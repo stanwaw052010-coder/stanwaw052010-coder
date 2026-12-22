@@ -25,10 +25,9 @@ A Windows 10/11 app that gives you a new face on your webcam, live. The picture 
 
 👉 [Code and install guide](https://github.com/stanwaw052010-coder/facechanger) · [Website and download](https://facechanger.vercel.app)
 
-### 📰 How it works (articles on Habr, in Russian)
+### 📰 How it works (an article on Habr, in Russian)
 
 - [Why the face "floats" in real-time face swap, and how I fixed it](https://habr.com/ru/articles/1122494/)
-- [I sped up a neural network exactly 1× and the video stopped lagging](https://habr.com/ru/articles/1123092/)
 
 ### 🛠 What I work with
 
