@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/stanwaw052010-coder/facechanger"><img src="https://img.shields.io/github/stars/stanwaw052010-coder/facechanger?style=for-the-badge&logo=github&label=Stars&color=8f6bff" alt="GitHub stars"></a>
-  <a href="https://facechanger.vercel.app"><img src="https://img.shields.io/badge/Download-Windows-5b8cff?style=for-the-badge&logo=windows" alt="Download for Windows"></a>
+  <a href="https://www.facechanger.lol"><img src="https://img.shields.io/badge/Download-Windows-5b8cff?style=for-the-badge&logo=windows" alt="Download for Windows"></a>
   <a href="https://habr.com/ru/users/FaceChanger/"><img src="https://img.shields.io/badge/Habr-articles-65a3be?style=for-the-badge" alt="Articles on Habr"></a>
   <a href="https://github.com/stanwaw052010-coder/facechanger/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-3fb950?style=for-the-badge" alt="MIT license"></a>
 </p>
@@ -23,7 +23,7 @@ A Windows 10/11 app that gives you a new face on your webcam, live. The picture 
 - **Any GPU or none.** NVIDIA through CUDA, AMD and Intel through DirectML, CPU as a fallback.
 - **Free and open.** MIT-licensed code, no ads, every feature included.
 
-👉 [Code and install guide](https://github.com/stanwaw052010-coder/facechanger) · [Website and download](https://facechanger.vercel.app)
+👉 [Code and install guide](https://github.com/stanwaw052010-coder/facechanger) · [Website and download](https://www.facechanger.lol)
 
 ### 📰 How it works (an article on Habr, in Russian)
 
@@ -41,7 +41,7 @@ A Windows 10/11 app that gives you a new face on your webcam, live. The picture 
 
 На Хабре пишу о том, что у неё внутри: трекинг лица, оптический поток, нейросети в реальном времени. С кодом и замерами.
 
-[Код](https://github.com/stanwaw052010-coder/facechanger) · [Сайт](https://facechanger.vercel.app) · [Статьи на Хабре](https://habr.com/ru/users/FaceChanger/)
+[Код](https://github.com/stanwaw052010-coder/facechanger) · [Сайт](https://www.facechanger.lol) · [Статьи на Хабре](https://habr.com/ru/users/FaceChanger/)
 
 </details>
 
